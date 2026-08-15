@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sajid Ahamed | Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+        body { background: #f4f7fb; color: #333; line-height: 1.6; }
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .profile {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: #cbd5e1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: #0f172a;
+            font-weight: bold;
+            border: 4px solid white;
+        }
+        header h1 { font-size: 2.8rem; margin-bottom: 10px; }
+        header p { color: #dbeafe; font-size: 1.15rem; }
+
+```
+    nav {
+        background: #111827;
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        padding: 15px;
+        position: sticky;
+        top: 0;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover { color: #38bdf8; }
+
+    .container {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    section {
+        background: white;
+        margin-bottom: 30px;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+        color: #0f172a;
+        margin-bottom: 20px;
+        border-left: 5px solid #38bdf8;
+        padding-left: 10px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: #f8fafc;
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid #e2e8f0;
+    }
+
+    ul { padding-left: 20px; }
+
+    .project {
+        background: #f8fafc;
+        padding: 20px;
+        border-radius: 10px;
+        border-left: 5px solid #0ea5e9;
+    }
+
+    .future {
+        background: #fefce8;
+        border-left: 5px solid #eab308;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .btn {
+        background: #0ea5e9;
+        color: white;
+        text-decoration: none;
+        padding: 12px 20px;
+        border-radius: 8px;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+
+    .btn:hover { background: #0284c7; }
+
+    footer {
+        background: #0f172a;
+        color: #cbd5e1;
+        text-align: center;
+        padding: 20px;
+        margin-top: 30px;
+    }
+
+    @media(max-width:600px){
+        header h1 { font-size: 2rem; }
+        nav { flex-wrap: wrap; }
+    }
+</style>
+```
+
+</head>
+<body>
+
+<header>
+    <div class="profile">Add Your Photo</div>
+    <h1>Sajid Ahamed A</h1>
+    <p>B.Tech Information Technology Student | Aspiring Cloud Computing Professional</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an aspiring IT professional interested in developing innovative technology solutions, with a
+        strong interest in <strong>cloud computing, database management, basic front-end development, and graphic design</strong>.
+        I enjoy learning new technologies, solving problems, and continuously improving my technical and
+        professional skills through projects and practical experience.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>B.Tech Information Technology</h3>
+            <p>Velammal College of Engineering and Technology</p>
+            <p><strong>2024 - 2028</strong></p>
+            <p>CGPA: <strong>8.49 (up to 3rd semester)</strong></p>
+        </div>
+
+```
+    <div class="card">
+        <h3>Higher Secondary</h3>
+        <p>SBOA Matriculation and Higher Secondary School</p>
+        <p><strong>2023 - 2024</strong></p>
+        <p>Score: <strong>90.83%</strong></p>
+    </div>
+
+    <div class="card">
+        <h3>High School</h3>
+        <p>St. Joseph's Matriculation and Higher Secondary School</p>
+        <p><strong>2021 - 2022</strong></p>
+        <p>Score: <strong>88.6%</strong></p>
+    </div>
+</div>
+```
+
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+        <div class="card"><strong>Basic SQL</strong></div>
+        <div class="card"><strong>Python Basics</strong></div>
+        <div class="card"><strong>Basic Programming in C</strong></div>
+        <div class="card"><strong>Basic Front-End Development</strong></div>
+        <div class="card"><strong>Graphic Designing</strong></div>
+        <div class="card"><strong>MS Word & PowerPoint</strong></div>
+    </div>
+
+```
+<h2 style="margin-top:30px;">Area of Interests</h2>
+<ul>
+    <li>Cloud Computing</li>
+    <li>Database Handling</li>
+    <li>Graphic Designing</li>
+    <li>Basic Front-End Development</li>
+</ul>
+
+<h2 style="margin-top:30px;">Soft Skills</h2>
+<ul>
+    <li>Time Management</li>
+    <li>Team Collaboration</li>
+    <li>Quick Learner</li>
+    <li>Leadership Qualities</li>
+    <li>Good Communication</li>
+</ul>
+
+<h2 style="margin-top:30px;">Languages Known</h2>
+<ul>
+    <li>Tamil</li>
+    <li>English</li>
+    <li>Hindi</li>
+    <li>Urdu (Spoken)</li>
+</ul>
+```
+
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+```
+<div class="project">
+    <h3>Content Based Movie Recommendation System</h3>
+    <p><strong>Internship Group Project</strong></p>
+    <p>
+        Worked as part of a group during my internship to develop a content-based movie recommendation system.
+        The project focused on recommending movies based on content attributes such as genres, descriptions,
+        and metadata using recommendation techniques.
+    </p>
+</div>
+
+<br>
+
+<div class="future">
+    <h3>Future Projects</h3>
+    <p><strong>Yet to be developed.</strong></p>
+    <p>
+        I am currently planning and preparing for future software and cloud-based projects that will
+        be added to this portfolio as they are completed.
+    </p>
+</div>
+```
+
+</section>
+
+<section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+        <li>Basic Graphic Designing</li>
+        <li>Basic SQL</li>
+        <li>MS Word & PowerPoint</li>
+        <li>Python Basics</li>
+        <li>Basic Programming in C</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:sajidahamed2043@gmail.com">sajidahamed2043@gmail.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+919962869496">+91 99628 69496</a></p>
+    <p><strong>Location:</strong> Madurai, Tamil Nadu, India</p>
+
+```
+<div class="buttons">
+    <a class="btn" href="https://github.com/sajidahamed2043-cloud" target="_blank">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/sajid-ahamed-b1b7163a8/" target="_blank">LinkedIn</a>
+    <a class="btn" href="https://leetcode.com/u/Sajid_Ahamed4/" target="_blank">LeetCode</a>
+</div>
+```
+
+</section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Sajid Ahamed A. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
